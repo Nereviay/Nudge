@@ -18,7 +18,9 @@ class NudgeNotificationService : NotificationListenerService() {
             "com.xiaomi.aicr",            // 小米澎湃AI引擎
             "com.miui.misound",           // 音质音效
             "com.miui.contentextension",  // 传送门
-            "com.miui.translationservice" // 传送门-翻译
+            "com.miui.translationservice", // 传送门-翻译
+            "com.xiaomi.finddevice",       // 查找设备
+            "com.xiaomi.smarthome"         // 米家
         )
 
         fun isBlocked(pkg: String): Boolean = pkg in BLOCKED_PACKAGES
